@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<opml version="1.0">
+    <head>
+        <title>Ines subscriptions in feedly Cloud</title>
+    </head>
+    <body>
+        <outline text="Data Engineering et MLOps" title="Data Engineering et MLOps">
+            <outline type="rss" text="Data Engineering Weekly" title="Data Engineering Weekly" xmlUrl="https://www.dataengineeringweekly.com/feed/" htmlUrl="https://dataengineeringweekly.com"/>
+            <outline type="rss" text="Towards Data Science" title="Towards Data Science" xmlUrl="https://towardsdatascience.com/feed" htmlUrl="https://towardsdatascience.com"/>
+            <outline type="rss" text="Databricks" title="Databricks" xmlUrl="http://databricks.com/feed" htmlUrl="https://databricks.com"/>
+            <outline type="rss" text="LEBIGDATA.FR" title="LEBIGDATA.FR" xmlUrl="https://www.lebigdata.fr/feed" htmlUrl="https://lebigdata.fr"/>
+        </outline>
+        <outline text="Coûts et infrastructure IA" title="Coûts et infrastructure IA">
+            <outline type="rss" text="MIT Technology Review" title="MIT Technology Review" xmlUrl="https://www.technologyreview.com/feed/" htmlUrl="https://technologyreview.com"/>
+            <outline type="rss" text="The New Stack | DevOps, Open Source, and Cloud Native News" title="The New Stack | DevOps, Open Source, and Cloud Native News" xmlUrl="http://thenewstack.io/blog/feed/" htmlUrl="https://thenewstack.io"/>
+            <outline type="rss" text="NVIDIA Developer" title="NVIDIA Developer" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw" htmlUrl="https://youtube.com"/>
+            <outline type="rss" text="Artificial Intelligence" title="Artificial Intelligence" xmlUrl="https://aws.amazon.com/blogs/amazon-ai/feed/" htmlUrl="https://amazon.com"/>
+        </outline>
+        <outline text="Modèles et IA générative open-source" title="Modèles et IA générative open-source">
+            <outline type="rss" text="LangChain Blog" title="LangChain Blog" xmlUrl="https://blog.langchain.com/rss/" htmlUrl="https://langchain.com"/>
+            <outline type="rss" text="KDnuggets" title="KDnuggets" xmlUrl="http://feeds.feedburner.com/kdnuggets-data-mining-analytics" htmlUrl="https://kdnuggets.com"/>
+            <outline type="rss" text="OpenAI" title="OpenAI" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A" htmlUrl="https://youtube.com"/>
+            <outline type="rss" text="Hugging Face - Blog" title="Hugging Face - Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co"/>
+            <outline type="rss" text="Google Alerts - LLM et MLOps" title="Google Alerts - LLM et MLOps" xmlUrl="https://www.google.fr/alerts/feeds/16335657942609220411/16435278286666917031" htmlUrl="https://google.com"/>
+        </outline>
+    </body>
+</opml>
